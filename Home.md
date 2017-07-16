@@ -5,3 +5,9 @@ Das Team besteht aus:
 - Valerij Stelmach (Spacket)
 - Christoph Ohlberg (IrgendSonKerl)
 - Olga Kriwtsowa (vkryutso)
+
+## To Do
+
+- Statuscode von Film auf Favoritenliste setzen (siehe Use Case) [ ]
+- Users URI fehlerhaft [ ]
+- Funktionen überarbeiten [ ]
