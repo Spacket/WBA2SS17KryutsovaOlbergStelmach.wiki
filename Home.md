@@ -12,4 +12,4 @@ Das Team besteht aus:
 - Users URI fehlerhaft [X]
 - Funktion überarbeiten [ ]
 - DEL Methode im Dienstgeber implementieren [ ]
-- Abfangen von gleichen Filmen [ ]
+- Abfangen von gleichen Filmen [X]
