@@ -15,7 +15,7 @@ Zusammenfassend haben wir nun, nachdem wir am Frontend im Semester davor gearbei
 - PUB/SUB via Faye
 - Deployment des Dienstgebers auf einem externen Server (Heroku)
 
-** Vorläufig geplante Funktion(en) bis zur endgültigen Abgabe **
+**Vorläufig geplante Funktion(en) bis zur endgültigen Abgabe**
 
 - Benachrichtigung erhalten wenn noch nicht erschienene Filme auf der Favoritenliste/Watchlist, released werden.
 - Authentifizierungsmöglichkeiten für User
