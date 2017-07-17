@@ -10,6 +10,6 @@ Das Team besteht aus:
 
 - Statuscode von Film auf Favoritenliste setzen (siehe Use Case) [ ]
 - Users URI fehlerhaft [X]
-- Funktion überarbeiten [ ]
+- Funktion überarbeiten [X]
 - DEL Methode im Dienstgeber implementieren [X]
 - Abfangen von gleichen Filmen [X]
