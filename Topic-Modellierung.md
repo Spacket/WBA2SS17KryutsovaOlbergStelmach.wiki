@@ -1,4 +1,3 @@
-Topic Modellierung
 
 ### Topic (User) Favoritenliste:<br>
 Ein User kann beliebig viele Filme auf die Favoritenliste setzen.<br>
