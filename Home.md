@@ -10,4 +10,4 @@ Das Team besteht aus:
 
 - Statuscode von Film auf Favoritenliste setzen (siehe Use Case) [ ]
 - Users URI fehlerhaft [ ]
-- Funktionen überarbeiten [ ]
+- Funktion "Zähler" überarbeiten [X]
