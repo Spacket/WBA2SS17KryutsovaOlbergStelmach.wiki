@@ -30,6 +30,6 @@ Im Folgenden die Beteiligung der einzelnen Teammitglieder an den Workshop Aufgab
 
 | Bearbeiter           | Workshop Aufgaben | Projektidee | Dienstgeber | Dienstnutzer  | Dokumentation |
 |----------------------|-------------------|-------------|-------------|---------------|---------------|
-| Valerij Stelmach   | 33.3              | 33.3        | 55%       | 60%           | 60%          |
-| Christoph Ohlberg    | 33.3              | 33.3        | 35%         | 30%           | 10%          |   
-| Volha Kryutsova  | 33.3              | 33.3        | 10%        | 10%           | 30%         |
+| Valerij Stelmach   | 33.3%            | 33.3%         | 55%       | 60%           | 60%          |
+| Christoph Ohlberg    | 33.3%               | 33.3%         | 35%         | 30%           | 10%          |   
+| Volha Kryutsova  | 33.3%               | 33.3%         | 10%        | 10%           | 30%         |
