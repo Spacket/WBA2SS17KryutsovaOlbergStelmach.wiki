@@ -4,7 +4,7 @@ Das Team besteht aus:
 
 - Valerij Stelmach (Spacket)
 - Christoph Ohlberg (IrgendSonKerl)
-- Olga Kriwtsowa (vkryutso)
+- Volha Kryutsova (vkryutso)
 
 ## To Do
 
