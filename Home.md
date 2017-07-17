@@ -9,5 +9,5 @@ Das Team besteht aus:
 ## To Do
 
 - Statuscode von Film auf Favoritenliste setzen (siehe Use Case) [ ]
-- Users URI fehlerhaft [ ]
-- Funktion "Zähler" überarbeiten [X]
+- Users URI fehlerhaft [X]
+- Funktion überarbeiten [ ]
